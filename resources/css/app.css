@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-slate-950 text-slate-100;
+        background-image:
+            radial-gradient(circle at top, rgba(34, 211, 238, 0.14), transparent 30%),
+            radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.12), transparent 24%),
+            linear-gradient(180deg, rgba(15, 23, 42, 1) 0%, rgba(2, 6, 23, 1) 100%);
+        min-height: 100vh;
+    }
+
+    ::selection {
+        @apply bg-cyan-300/30 text-white;
+    }
+}
+
+@layer components {
+    .ef-shell {
+        @apply relative min-h-screen overflow-hidden;
+    }
+
+    .ef-container {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .ef-panel {
+        @apply rounded-3xl border border-white/10 bg-white/95 text-slate-900 shadow-2xl shadow-slate-950/20 backdrop-blur;
+    }
+
+    .ef-panel-dark {
+        @apply rounded-3xl border border-white/10 bg-slate-900/70 text-slate-100 shadow-2xl shadow-slate-950/30 backdrop-blur;
+    }
+
+    .ef-pill {
+        @apply inline-flex items-center rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-cyan-100;
+    }
+
+    .ef-stat {
+        @apply ef-panel p-6;
+    }
+
+    .ef-input {
+        @apply w-full rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 text-slate-900 shadow-sm transition placeholder:text-slate-400 focus:border-cyan-500 focus:outline-none focus:ring-4 focus:ring-cyan-500/15;
+    }
+
+    .ef-input-dark {
+        @apply w-full rounded-2xl border border-white/10 bg-slate-950/60 px-4 py-3 text-slate-100 shadow-sm transition placeholder:text-slate-500 focus:border-cyan-400 focus:outline-none focus:ring-4 focus:ring-cyan-400/20;
+    }
+
+    .ef-file-input {
+        @apply block w-full rounded-2xl border border-white/10 bg-slate-950/60 px-4 py-3 text-sm text-slate-300 file:mr-4 file:rounded-xl file:border-0 file:bg-cyan-500/15 file:px-4 file:py-2 file:font-semibold file:text-cyan-200 hover:file:bg-cyan-500/25;
+    }
+
+    .ef-table {
+        @apply min-w-full divide-y divide-slate-200 overflow-hidden rounded-2xl;
+    }
+
+    .ef-legacy-card {
+        @apply rounded-[2rem] border border-cyan-400/15 bg-slate-900/75 text-slate-100 shadow-2xl shadow-slate-950/30 backdrop-blur;
+    }
+
+    .ef-legacy-card table {
+        @apply text-slate-100;
+    }
+
+    .ef-legacy-card thead {
+        @apply border-b border-white/10;
+    }
+
+    .ef-legacy-card tbody tr {
+        @apply border-white/10;
+    }
+
+    .ef-legacy-card .text-gray-900,
+    .ef-legacy-card .text-gray-800,
+    .ef-legacy-card .text-gray-700 {
+        @apply text-slate-100;
+    }
+
+    .ef-legacy-card .text-gray-600,
+    .ef-legacy-card .text-gray-500 {
+        @apply text-slate-300;
+    }
+
+    .ef-legacy-card .divide-gray-200 {
+        @apply divide-white/10;
+    }
+
+    .ef-legacy-card .border-gray-200,
+    .ef-legacy-card .border-gray-300 {
+        @apply border-white/10;
+    }
+
+    .ef-legacy-card .bg-gray-50,
+    .ef-legacy-card .bg-gray-100 {
+        @apply bg-white/5;
+    }
+
+    .ef-legacy-card .text-blue-600,
+    .ef-legacy-card .text-blue-800,
+    .ef-legacy-card .text-indigo-600 {
+        @apply text-cyan-300;
+    }
+
+    .ef-legacy-card .hover\:text-blue-800:hover,
+    .ef-legacy-card .hover\:text-blue-900:hover,
+    .ef-legacy-card .hover\:text-indigo-900:hover {
+        @apply text-cyan-200;
+    }
+
+    .ef-legacy-card .text-red-600 {
+        @apply text-rose-300;
+    }
+
+    .ef-legacy-card .hover\:text-red-900:hover {
+        @apply text-rose-200;
+    }
+
+    .ef-legacy-card .text-green-600 {
+        @apply text-emerald-300;
+    }
+
+    .ef-legacy-card .hover\:text-green-900:hover {
+        @apply text-emerald-200;
+    }
+}
